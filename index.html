@@ -12,6 +12,61 @@
     transform: none;
     pointer-events: none;
   }
+
+  /* Keep the entire date card centered and compact, including on narrow tiles. */
+  .tour .stop .stop-info {
+    position: absolute;
+    inset: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 8%;
+    gap: min(3cqw, 3cqh);
+    font-size: min(6.4cqw, 6.4cqh);
+    line-height: 1.16;
+    overflow: hidden;
+  }
+  .tour .stop .stop-info .tile-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: min(2.5cqw, 2.5cqh);
+    padding: 0;
+    width: 100%;
+    margin: 0;
+  }
+  .tour .stop .stop-info .date {
+    font-size: min(13cqw, 13cqh);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: .015em;
+  }
+  .tour .stop .stop-info .city {
+    font-size: min(10cqw, 10cqh);
+    font-weight: 800;
+    line-height: 1.05;
+    text-wrap: balance;
+  }
+  .tour .stop .stop-info .venue {
+    font-size: min(8cqw, 8cqh);
+    font-weight: 700;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+  .tour .stop .stop-info > span:last-child {
+    font-size: min(6.4cqw, 6.4cqh);
+    line-height: 1.16;
+    text-wrap: balance;
+  }
+  .tour .stop[open] .plus {
+    top: min(3cqw, 3cqh);
+    right: min(4cqw, 4cqh);
+    font-size: min(10cqw, 10cqh);
+    line-height: 1;
+  }
 </style></head><body><svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="popstar-neon" color-interpolation-filters="sRGB"><feFlood flood-color="#d7ff3f"/><feComposite in2="SourceAlpha" operator="in"/></filter></defs></svg><main class="poster"><header><h1 class="sr-only">Tinashe — A Night With a Popstar</h1><div class="ticker" aria-label="A Night With a Popstar tour dates"><div class="ticker-track"><span class="ticker-set"><b class="ticker-title">A NIGHT WITH A <img class="popstar-logo ticker-logo" src="assets/popstar-logo.png" alt="POPSTAR"></b><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>T · TORONTO, ON · JUNE 5</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>I · INGLEWOOD, CA · JUNE 8</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>N · NEW YORK, NY · JUNE 11</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>A · ATLANTA, GA · JUNE 14</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>S · SEATTLE, WA · JUNE 18</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>H · HOUSTON, TX · JUNE 21</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>E · EUROPE, TBA · JULY</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"></span><span class="ticker-set" aria-hidden="true"><b class="ticker-title">A NIGHT WITH A <img class="popstar-logo ticker-logo" src="assets/popstar-logo.png" alt="POPSTAR"></b><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>T · TORONTO, ON · JUNE 5</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>I · INGLEWOOD, CA · JUNE 8</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>N · NEW YORK, NY · JUNE 11</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>A · ATLANTA, GA · JUNE 14</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>S · SEATTLE, WA · JUNE 18</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>H · HOUSTON, TX · JUNE 21</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"><span>E · EUROPE, TBA · JULY</span><img class="ticker-star" src="assets/tinashe-star-logo-pink.svg" alt="" aria-hidden="true"></span></div></div></header><section class="tour" aria-label="Tinashe tour dates. Open a letter for venue details"><figure class="photo-grid"><img src="assets/portrait.jpg" alt="Tinashe in a white feathered jacket, her hair swept across her face"></figure><details class="stop tile-1"><summary aria-label="T: June 05, Toronto. Open venue details"><svg class="letter" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><title>T</title><path fill="currentColor" d="M773 1181V0H478V1181H23V1409H1229V1181Z" transform="matrix(0.5677786 0 0 -0.5677786 144.5706175 900.0000000)"/></svg><span class="plus" aria-hidden="true">+</span></summary><div class="stop-info"><span class="tile-meta"><span class="date">06.05.27</span><span class="city">Toronto, ON</span></span><span class="venue">The Concert Hall</span><span>ON, Canada<br>Tickets on sale soon</span></div></details><details class="stop tile-2"><summary aria-label="I: June 08, Inglewood. Open venue details"><svg class="letter" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><title>I</title><path fill="currentColor" d="M137 0V1409H432V0Z" transform="matrix(0.5677786 0 0 -0.5677786 338.4669979 900.0000000)"/></svg><span class="plus" aria-hidden="true">+</span></summary><div class="stop-info"><span class="tile-meta"><span class="date">06.08.27</span><span class="city">Inglewood, CA</span></span><span class="venue">YouTube Theater</span><span>CA, USA<br>Tickets on sale soon</span></div></details><details class="stop tile-3"><summary aria-label="N: June 11, New York. Open venue details"><svg class="letter" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><title>N</title><path fill="currentColor" d="M995 0 381 1085Q399 927 399 831V0H137V1409H474L1097 315Q1079 466 1079 590V1409H1341V0Z" transform="matrix(0.5677786 0 0 -0.5677786 80.4116395 900.0000000)"/></svg><span class="plus" aria-hidden="true">+</span></summary><div class="stop-info"><span class="tile-meta"><span class="date">06.11.27</span><span class="city">New York, NY</span></span><span class="venue">Terminal 5</span><span>NY, USA<br>Tickets on sale soon</span></div></details><details class="stop tile-4"><summary aria-label="A: June 14, Atlanta. Open venue details"><svg class="letter" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><title>A</title><path fill="currentColor" d="M1133 0 1008 360H471L346 0H51L565 1409H913L1425 0ZM739 1192 733 1170Q723 1134 709.0 1088.0Q695 1042 537 582H942L803 987L760 1123Z" transform="matrix(0.5677786 0 0 -0.5677786 80.9794180 900.0000000)"/></svg><span class="plus" aria-hidden="true">+</span></summary><div class="stop-info"><span class="tile-meta"><span class="date">06.14.27</span><span class="city">Atlanta, GA</span></span><span class="venue">The Eastern</span><span>GA, USA<br>Tickets on sale soon</span></div></details><details class="stop tile-5"><summary aria-label="S: June 18, Seattle. Open venue details"><svg class="letter" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><title>S</title><path fill="currentColor" d="M1286 406Q1286 199 1132.5 89.5Q979 -20 682 -20Q411 -20 257.0 76.0Q103 172 59 367L344 414Q373 302 457.0 251.5Q541 201 690 201Q999 201 999 389Q999 449 963.5 488.0Q928 527 863.5 553.0Q799 579 616 616Q458 653 396.0 675.5Q334 698 284.0 728.5Q234 759 199.0 802.0Q164 845 144.5 903.0Q125 961 125 1036Q125 1227 268.5 1328.5Q412 1430 686 1430Q948 1430 1079.5 1348.0Q1211 1266 1249 1077L963 1038Q941 1129 873.5 1175.0Q806 1221 680 1221Q412 1221 412 1053Q412 998 440.5 963.0Q469 928 525.0 903.5Q581 879 752 842Q955 799 1042.5 762.5Q1130 726 1181.0 677.5Q1232 629 1259.0 561.5Q1286 494 1286 406Z" transform="matrix(0.5517241 0 0 -0.5517241 128.9655172 888.9655172)"/></svg><span class="plus" aria-hidden="true">+</span></summary><div class="stop-info"><span class="tile-meta"><span class="date">06.18.27</span><span class="city">Seattle, WA</span></span><span class="venue">Showbox SoDo</span><span>WA, USA<br>Tickets on sale soon</span></div></details><details class="stop tile-6"><summary aria-label="H: June 21, Houston. Open venue details"><svg class="letter" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><title>H</title><path fill="currentColor" d="M1046 0V604H432V0H137V1409H432V848H1046V1409H1341V0Z" transform="matrix(0.5677786 0 0 -0.5677786 80.4116395 900.0000000)"/></svg><span class="plus" aria-hidden="true">+</span></summary><div class="stop-info"><span class="tile-meta"><span class="date">06.21.27</span><span class="city">Houston, TX</span></span><span class="venue">White Oak Music Hall</span><span>TX, USA<br>Tickets on sale soon</span></div></details><details class="stop tile-7"><summary aria-label="E: July, Europe. Open updates and presale details"><svg class="letter" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><title>E</title><path fill="currentColor" d="M137 0V1409H1245V1181H432V827H1184V599H432V228H1286V0Z" transform="matrix(0.5677786 0 0 -0.5677786 96.0255500 900.0000000)"/></svg><span class="plus" aria-hidden="true">+</span></summary><div class="stop-info"><span class="tile-meta"><span class="date">JULY 2027</span><span class="city">Europe · TBA</span></span><span class="venue">Europe dates to be announced</span><span>Updates &amp; presale signup coming soon.</span></div></details><div class="album-slot"><a class="album-link" href="https://tinashe.lnk.to/Popstar" target="_blank" rel="noopener noreferrer" aria-label="Listen to Tinashe’s Popstar album (opens in a new tab)"><span class="cd-case"><img src="assets/popstar-cover.png" alt="Tinashe Popstar album cover" width="1250" height="1250"></span><span class="album-label">PRESS PLAY ↗</span></a></div><aside class="editorial collage-panel" aria-label="The pop issue: Tinashe collage">
 <span class="eyebrow">THE POP ISSUE / TINASHE <span>VOL. 001 / 2027</span></span>
 <div class="rail-headline"><p>THE SHOW<br>MUST GO ON.</p><a class="artist-site popstar-link" href="https://www.tinashenow.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Tinashe's official website (opens in a new tab)"><span class="press-me">PRESS ME <span aria-hidden="true">↘</span></span><span class="linked-sticker"><img src="assets/popstar-silver.png" alt="POPSTAR"></span></a></div>
